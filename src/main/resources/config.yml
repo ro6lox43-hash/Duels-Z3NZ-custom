@@ -1,0 +1,22 @@
+# Set to true by /pvp setup. Nothing is created in any world until an admin runs /pvp setup.
+setup: false
+
+# The void world that /pvp setup creates. It only contains the duel arenas.
+world: pvp_duels
+
+# Number of arenas (= duels that can run at the same time)
+arenas: 4
+arena-radius: 14
+arena-height: 40
+floor-y: 64
+floor-material: SMOOTH_STONE
+edge-material: POLISHED_BLACKSTONE_BRICKS
+
+# Seconds
+countdown: 5
+time-limit: 300
+end-delay: 3
+
+# Commands players may still use during a duel (admins can use everything)
+allowed-commands:
+  - pvp
