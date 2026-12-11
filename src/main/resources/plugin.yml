@@ -1,0 +1,13 @@
+name: DuelKits
+version: 1.0
+main: id.duel.Duels
+api-version: '26.1.2'
+commands:
+  pvp:
+    description: PvP duels
+    aliases: [duel, duels]
+    usage: /pvp
+permissions:
+  duelkits.admin:
+    default: op
+    
